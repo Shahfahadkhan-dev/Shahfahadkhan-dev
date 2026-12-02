@@ -1,117 +1,134 @@
-<div align="center"><!-- PREMIUM MIDNIGHT BLUE HEADER --><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1C,50:102A56,100:2463A6&height=220&section=header&text=SHAH%20FAHAD&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=STUDENT%20DEVELOPER%20%7C%20STUDENT%20INTERN&descAlignY=58&descSize=16&animation=fadeIn" /><!-- ANIMATED HEADLINE --><a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Student+Developer+%F0%9F%92%BB;C+%26+C%2B%2B+Enthusiast+%E2%9A%A1;Building+Strong+Software+Foundations+%F0%9F%9A%80;Aspiring+Full+Stack+Developer+%F0%9F%8C%90" alt="Typing SVG" />
-</a><br/>Building strong foundations. Writing meaningful code. Growing every day.
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=3" width="100%" /><br/>SHAH FAHAD
 
-""GitHub" (https://img.shields.io/badge/GitHub-Shahfahadkhan--dev-181717?style=for-the-badge&logo=github)" (https://github.com/Shahfahadkhan-dev)
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/shah-fahad-dev/)
-""Email" (https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:shahfahadkhan.dev@gmail.com)
+STUDENT DEVELOPER & ASPIRING SOFTWARE ENGINEER
 
-</div>---
+Building a strong foundation in programming, software development and problem-solving.
 
-👨‍💻 About Me
+<br/><a href="https://github.com/Shahfahadkhan-dev">
+<img src="https://img.shields.io/badge/GITHUB-0B1220?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/shah-fahad-dev/">
+<img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=flat-square&logo=linkedin&logoColor=58A6FF" />
+</a>
+<a href="mailto:shahfahadkhan.dev@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-0B1220?style=flat-square&logo=gmail&logoColor=58A6FF" />
+</a><br/>"PAKISTAN"   ·   "C / C++"   ·   "SOFTWARE DEVELOPMENT"
 
-Hello! I'm Shah Fahad, a student developer from Pakistan, passionate about programming and software development.
+<br/><img src="https://capsule-render.vercel.app/api?type=rect&color=1D4ED8&height=1" width="70%" /></div>01. Profile
 
-I'm currently strengthening my programming fundamentals with a primary focus on C and C++, while gradually expanding my knowledge of web development.
+I'm Shah Fahad, a student developer from Pakistan interested in programming, technology and software engineering.
 
-I believe becoming a good developer is not about knowing every technology. It's about understanding the fundamentals, solving problems, and continuously improving.
+My current focus is building strong programming fundamentals through C and C++, developing logical problem-solving skills, and exploring the foundations of web development.
 
-- 🎓 Student Developer & Student Intern
-- 💻 Focused on C and C++ programming
-- 🌐 Exploring HTML and web development
-- 📚 Currently strengthening my C++ knowledge
-- 🚀 Aspiring Full Stack Developer
-- 🤝 Open to internship opportunities and learning collaborations
-- 📍 Based in Pakistan
+I believe meaningful progress comes from understanding the fundamentals, practising consistently, and learning through real projects.
+
+Currently focused on
+
+- C and C++ programming
+- Programming fundamentals and logical thinking
+- HTML and web development basics
+- Building practical development experience
+
+Career direction: Full Stack Development and Software Engineering.
 
 ---
 
-🛠️ Technical Arsenal
+02. Technical Stack
 
-Programming Languages
+<table>
+<tr>
+<td width="50%" valign="top">PROGRAMMING
 
-<p>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-</p>Web Technologies
+<img src="https://img.shields.io/badge/C-111827?style=flat-square&logo=c&logoColor=A8B9CC" />
+<img src="https://img.shields.io/badge/C%2B%2B-111827?style=flat-square&logo=cplusplus&logoColor=58A6FF" /></td>
+<td width="50%" valign="top">WEB TECHNOLOGIES
 
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-</p>Development Tools
+<img src="https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=E34F26" /></td>
+</tr>
+<tr>
+<td width="50%" valign="top">DEVELOPMENT TOOLS
 
-<p>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Dev--C++-284B63?style=for-the-badge&logo=cplusplus&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-</p>---
+<img src="https://img.shields.io/badge/VS_Code-111827?style=flat-square&logo=visualstudiocode&logoColor=58A6FF" />
+<img src="https://img.shields.io/badge/Dev--C%2B%2B-111827?style=flat-square&logo=cplusplus&logoColor=58A6FF" /></td>
+<td width="50%" valign="top">PLATFORM & VERSION CONTROL
 
-📊 GitHub Analytics
+<img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Windows-111827?style=flat-square&logo=windows&logoColor=58A6FF" /></td>
+</tr>
+</table>---
 
-<div align="center">My GitHub Statistics
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Shahfahadkhan-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" /><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahfahadkhan-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />Contribution Streak
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Shahfahadkhan-dev&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />Contribution Activity
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shahfahadkhan-dev&bg_color=0D1117&color=58A6FF&line=2463A6&point=FFFFFF&area=true&hide_border=true" /></div>---
-
-🎯 Current Focus & Learning Journey
-
-I'm focused on developing a strong technical foundation before moving toward more advanced software engineering concepts.
+03. Development Journey
 
 Area| Focus
 C Programming| Strengthening fundamentals
 C++| Primary learning focus
-HTML| Web development fundamentals
-Problem Solving| Improving logical thinking
-Software Development| Building practical experience
-Full Stack Development| Long-term learning goal
+HTML| Web development foundations
+Problem Solving| Developing logical thinking
+Software Engineering| Building practical knowledge
+Full Stack| Long-term career direction
+
+I prefer mastering the fundamentals before moving into more advanced technologies.
 
 ---
 
-🚀 Goals & Aspirations
+04. Projects & Practical Work
 
-My long-term vision is to become a capable software engineer with the ability to design and build useful applications.
+I'm developing my experience through beginner-level programming projects.
 
-- 📌 Strengthen C and C++ programming skills.
-- 📌 Improve problem-solving abilities.
-- 📌 Learn Data Structures and Algorithms.
-- 📌 Develop strong web development skills.
-- 📌 Learn Full Stack Development.
-- 📌 Build meaningful real-world projects.
-- 📌 Gain professional experience through internships.
-- 📌 Become an active contributor to the developer community.
+My current areas of interest include:
 
----
+- Console-based applications
+- C and C++ programming exercises
+- Problem-solving applications
+- Beginner web development projects
 
-💡 My Developer Philosophy
-
-«"Great developers aren't defined by how much code they write, but by how thoughtfully they solve problems."»
-
-I believe in consistency over shortcuts, fundamentals over hype, and continuous learning over perfection.
-
-Every project is an opportunity to learn something new. Every challenge is an opportunity to become better.
+As my projects become available publicly, this section will feature selected repositories, descriptions and source code.
 
 ---
 
-🤝 Let's Connect
+05. GitHub Overview
 
-I'm always interested in connecting with fellow developers, learning from experienced professionals, and exploring opportunities to grow.
+<div align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=Shahfahadkhan-dev&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" /><br/><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahfahadkhan-dev&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6" alt="Most used languages" /><br/><img width="100%" src="https://streak-stats.demolab.com?user=Shahfahadkhan-dev&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak" /></div>---
 
-Currently open to:
+06. Future Objectives
 
-- 💼 Internship opportunities
-- 🤝 Learning collaborations
-- 💻 Programming discussions
-- 🌐 Developer networking
+My goal is to grow into a capable software engineer with the ability to design and build useful applications.
 
-<div align="center">""LinkedIn" (https://img.shields.io/badge/LinkedIn-Shah%20Fahad-0A66C2?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/shah-fahad-dev/)
-""Email" (https://img.shields.io/badge/Email-shahfahadkhan.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:shahfahadkhan.dev@gmail.com)
-""GitHub" (https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)" (https://github.com/Shahfahadkhan-dev)
+- Strengthen C and C++ programming.
+- Develop problem-solving and algorithmic thinking.
+- Learn Data Structures and Algorithms.
+- Build practical software projects.
+- Expand into modern web technologies.
+- Progress toward Full Stack Development.
+- Gain professional experience through internships.
+- Explore open-source collaboration.
 
-<br/>Thanks for visiting my profile! 👋
+---
 
-Let's learn, build, and grow together.
+07. Philosophy
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2463A6,50:102A56,100:080D1C&height=110&section=footer" /></div>
+<div align="center">UNDERSTAND THE FUNDAMENTALS. BUILD WITH PURPOSE.
+
+</div>I believe good development is driven by curiosity, consistency and clear thinking.
+
+I don't aim to know everything at once. I aim to understand what I learn, apply it meaningfully, and improve with every project.
+
+Learn deliberately. Build consistently. Improve continuously.
+
+---
+
+08. Connect
+
+I'm open to professional networking, internship opportunities and learning collaborations.
+
+<div align="center"><a href="https://www.linkedin.com/in/shah-fahad-dev/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-111827?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
+</a><a href="mailto:shahfahadkhan.dev@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-111827?style=for-the-badge&logo=gmail&logoColor=58A6FF" />
+</a><br/><br/>
+
+<sub>SHAH FAHAD · STUDENT DEVELOPER · PAKISTAN</sub>
+
+<br/><sub>Building today. Preparing for tomorrow.</sub>
+
+</div>
